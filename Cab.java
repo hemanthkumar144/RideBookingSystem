@@ -2,20 +2,25 @@ package com.crimsonlogic.ridesharing.Vehicle;
 public class Cab extends Vehicle {
     public String cab_type;
     public String cab_no;
-    void Cab(String cab_type,String cab_no)
-    {
-        cab_type=this.cab_type;
-        cab_no=this.cab_no;
+    public String cab_color;
+
+    public Cab(String cab_type, String cab_no, String cab_color) {
+        this.cab_type = cab_type;
+        this.cab_no = cab_no;
+        this.cab_color = cab_color;
     }
-void DisplayCabDetails()
+
+    public void DisplayCabDetails()
 {
     System.out.println(this.cab_type);
     System.out.println(this.cab_no);
+    System.out.println(this.cab_color);
 }
 
     @Override
-    void calculateFare(double Amount)
+    public void calculateFare(int kms)
     {
+
         System.out.println("cab fair calculated");
     }
 }

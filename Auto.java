@@ -10,8 +10,15 @@ String Auto_no;
         Auto_no = auto_no;
 
     }
+    public void DisplayautoDetails()
+    {
+        System.out.println(Auto_type);
+        System.out.println(Auto_color);
+        System.out.println(Auto_no);
+    }
+
 @Override
-    void calculateFare(double Amount)
+public void calculateFare(int kms)
     {
         System.out.println("Auto fair calculated");
     }

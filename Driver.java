@@ -1,9 +1,9 @@
 package com.crimsonlogic.ridesharing.Driver;
 public class Driver {
-    void acceptRide() {
+    public void acceptRide() {
         System.out.println("Ride Accepted");
     }
-    void rejectRide() {
+    public void rejectRide() {
         System.out.println("Ride Rejected");
     }
 }

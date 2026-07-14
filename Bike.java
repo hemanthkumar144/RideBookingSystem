@@ -17,7 +17,7 @@ public void DisplayBikeDetails()
     System.out.println(this.Bike_color);
 }
     @Override
-    public void calculateFare(double Amount)
+    public void calculateFare(int kms)
     {
         System.out.println("fair calculated");
     }
